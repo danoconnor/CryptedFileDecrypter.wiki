@@ -1,5 +1,3 @@
-# Using the Crypted File Decrypter
-
 ## How to download the tool
 
 ## How to run the tool
