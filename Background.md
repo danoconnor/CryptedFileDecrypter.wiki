@@ -19,3 +19,8 @@ Now getting a little frustrated at the lack of progress, I turned my attention o
 
 This lead me to searching for more information on the virus, where I eventually came across [this](https://www.webroot.com/blog/2016/08/16/nemucod-ransomware-analysis/) technical analysis. The analysis told me that the virus did indeed use XOR encryption to encrypt the first one or two kilobytes of the files, depending on the version of the virus.
 # Solution
+Armed with technical knowledge of the virus, I wrote a quick proof of concept application that XOR'd the first two kilobytes of a valid backup file with the first two kilobytes of its encrypted counterpart to produce a decryption key. Then I used that decryption key on a different encrypted file to produce the original, unencrypted version.
+
+With a successful proof of concept, I quickly wrote a simple Windows Forms application that performed the same logic. The tool worked on all of the sample encrypted files I had, so I sent it to my grandfather with instructions on how to use it. He got back to me the next day saying that the tool worked and had decrypted all of his files successfully.
+
+Mission accomplished.
