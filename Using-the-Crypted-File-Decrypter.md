@@ -1,5 +1,5 @@
 ## How to download the tool
-Click the download link [here](https://github.com/danoconnor/CryptedFileDecrypter/archive/master.zip).
+Click the download link [here](https://github.com/danoconnor/CryptedFileDecrypter/releases/download/v1.0/CryptedFileDecrypter.zip).
 
 ## How to run the tool
 1. Locate the downloaded CryptedFileDecrypter.zip file (likely in your Downloads folder).
