@@ -4,9 +4,8 @@ Click the download link [here](https://github.com/danoconnor/CryptedFileDecrypte
 ## How to run the tool
 1. Locate the downloaded CryptedFileDecrypter.zip file (likely in your Downloads folder).
 2. Right click on the .zip and select Extract All.
-3. Locate the folder where the extracted files are and navigate to the Binaries subfolder.
-4. Run the Setup file and follow the instructions to install
-5. You may see a warning message from Windows saying that the application is unrecognized. It is safe to ignore this warning and continue.
+3. Locate the extracted files and run the Setup file. Follow the instructions to install the application.
+4. You may see a warning message from Windows saying that the application is unrecognized. It is safe to ignore this warning and continue.
 5. If the application does not start automatically after the installation, you can find it by searching for "CryptedFileDecrypter" in your start menu.
 ## Finding an unencrypted backup file
 For the decrypter to work, you just need to find one unencrypted backup of a file that has been encrypted. Once you have a single backup, then the tool can decrypt the rest of your encrypted files. Any backup file of any type will work, as long as there is a matching encrypted version. 
