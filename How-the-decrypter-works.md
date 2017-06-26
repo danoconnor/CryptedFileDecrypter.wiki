@@ -11,7 +11,7 @@ To find the length of the encrypted portion, the program does a diff of the two 
 
 The program does as much error checking as possible to make sure that the two files are compatible and that the key is valid. It will check that the unencrypted file does not end in .crypted, that the encrypted file does end in .crypted, and that the lengths of the files are within one byte of each other. It will also ensure that the key length is greater than zero. 
 
-If all of those checks pass, then the user is allowed to continue on to the decryption phase and the 
+If all of those checks pass, then the user is allowed to continue on to the decryption phase.
 
 Additionally, if the checks pass then the key will be saved to disk. This allows the user to skip the key calculation step if they close and reopen the program. If a saved key is loaded, users can still recalculate the key using new sample files.
 
